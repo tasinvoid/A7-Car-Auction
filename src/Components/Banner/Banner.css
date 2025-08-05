@@ -1,0 +1,23 @@
+.bg {
+  background-image: url("../../assets/Banner-min.jpg");
+  background-position: right center;
+  background-size: 130% auto;
+  background-repeat: no-repeat;
+  height: 600px;
+  -webkit-transform: scaleX(-1);
+  transform: scaleX(-1);
+}
+
+.text-container {
+  opacity: 0;
+  transform: translateY(-120px) scaleX(1);
+  animation: fadeInUp 1s forwards;
+  transition: transform 0.5s ease;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(20px) scaleX(-1);
+  }
+}

@@ -1,0 +1,6 @@
+.notClicked {
+  color: gray;
+}
+.clicked {
+  color: red;
+}

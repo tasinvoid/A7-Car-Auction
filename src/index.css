@@ -1,0 +1,97 @@
+@import url("https://fonts.googleapis.com/css2?family=PT+Mono&display=swap");
+@font-face {
+  font-family: "Liberty";
+  src: url("https://s3-us-west-2.amazonaws.com/s.cdpn.io/907368/liberty.otf");
+}
+@import "tailwindcss";
+@plugin "daisyui";
+body{
+  background-color: #1b252d;
+  color: white;
+}
+
+.font {
+  font-family: "PT Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+.font-bold {
+  font-family: "PT Mono", monospace;
+  font-weight: 600;
+  font-style: normal;
+}
+.bg-color {
+  background-image: linear-gradient(
+    to right bottom,
+    #1d232a,
+    #172129,
+    #15242c,
+    #183946,
+    #19748c
+  );
+}
+.text {
+  font-family: "Liberty";
+  font-weight: 100;
+  font-size: 3rem;
+  letter-spacing: -0.25em;
+  flex-flow: row;
+}
+
+.letter {
+  color: #d9fdff;
+  text-shadow: 0 0 2rem #00f0ff;
+  display: inline-block;
+
+  &.letter-2 {
+    transform: translate(-0.2rem, 1rem) rotate(10deg);
+    animation: flicker 2s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes flicker {
+  0% {
+    opacity: 1;
+    transform: translate(-0.2rem, 1rem) rotate(10deg);
+  }
+  5% {
+    opacity: 1;
+    transform: translate(-0.2rem, 1rem) rotate(10deg);
+  }
+  5.5% {
+    opacity: 0;
+    transform: translate(-0.2rem, 1rem) rotate(10deg);
+  }
+  6% {
+    opacity: 1;
+    transform: translate(-0.2rem, 1rem) rotate(10deg);
+  }
+
+  6.5% {
+    opacity: 1;
+    transform: translate(-0.2rem, 1rem) rotate(10deg);
+  }
+
+  7% {
+    opacity: 0;
+    transform: translate(-0.2rem, 1rem) rotate(10deg);
+  }
+
+  8% {
+    opacity: 1;
+    transform: translate(-0.2rem, 1rem) rotate(10deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: translate(-0.2rem, 1rem) rotate(13deg);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate(-0.2rem, 1rem) rotate(10deg);
+  }
+}
+.noCursor {
+  cursor: not-allowed;
+}

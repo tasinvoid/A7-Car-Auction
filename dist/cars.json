@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Aston Martin DB11",
+    "current_bid": 2850,
+    "time_left": "1 Day left",
+    "title": "Aston Martin DB11",
+    "description": "The Aston Martin DB11 is a beautifully crafted grand tourer with advanced technology and a powerful engine.",
+    "bidsCount": 15,
+    "img": "https://images.unsplash.com/photo-1704340142770-b52988e5b6eb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDF8MHxzZWFyY2h8MXx8Y2FyfGVufDB8fDB8fHww"
+  },
+  {
+    "id": 2,
+    "name": "Rolls-Royce Phantom",
+    "current_bid": 21850,
+    "time_left": "3 Days left",
+    "title": "Rolls-Royce Phantom",
+    "description": "The Rolls-Royce Phantom is the pinnacle of luxury and craftsmanship, providing unparalleled comfort and performance.",
+    "bidsCount": 10,
+    "img": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8Y2FyfGVufDB8fDB8fHww"
+  },
+  {
+    "id": 3,
+    "name": "Porsche 911 Turbo",
+    "current_bid": 28530,
+    "time_left": "2 Days left",
+    "title": "Porsche 911 Turbo",
+    "description": "The Porsche 911 Turbo blends superb engineering with exhilarating performance, making it a top choice for driving enthusiasts.",
+    "bidsCount": 20,
+    "img": "https://images.unsplash.com/photo-1502877338535-766e1452684a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Y2FyfGVufDB8fDB8fHww"
+  },
+  {
+    "id": 4,
+    "name": "Bentley Continental GT",
+    "current_bid": 72850,
+    "time_left": "4 Days left",
+    "title": "Bentley Continental GT",
+    "description": "The Bentley Continental GT combines elegant design with impressive performance, perfect for long-distance travel.",
+    "bidsCount": 8,
+    "img": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGNhcnxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+    "id": 5,
+    "name": "Ferrari LaFerrari",
+    "current_bid": 28950,
+    "time_left": "1 Day left",
+    "title": "Ferrari LaFerrari",
+    "description": "The LaFerrari is one of the most powerful and technologically advanced cars in the world, representing the pinnacle of Ferrari's engineering.",
+    "bidsCount": 5,
+    "img": "https://images.unsplash.com/photo-1508974239320-0a029497e820?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGNhcnxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+    "id": 6,
+    "name": "Lamborghini Aventador",
+    "current_bid": 28590,
+    "time_left": "5 Days left",
+    "title": "Lamborghini Aventador",
+    "description": "The Lamborghini Aventador boasts a fierce design and powerful V12 engine, delivering an unparalleled driving experience.",
+    "bidsCount": 12,
+    "img": "https://images.unsplash.com/photo-1469285994282-454ceb49e63c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fGNhcnxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+    "id": 7,
+    "name": "Maserati GranTurismo",
+    "current_bid": 28508,
+    "time_left": "2 Days left",
+    "title": "Maserati GranTurismo",
+    "description": "The Maserati GranTurismo is known for its luxurious interior and thrilling performance, making it a fabulous choice.",
+    "bidsCount": 6,
+    "img": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGNhcnxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+    "id": 8,
+    "name": "McLaren 720S",
+    "current_bid": 28530,
+    "time_left": "3 Days left",
+    "title": "McLaren 720S",
+    "description": "The McLaren 720S represents the next generation of supercars, offering incredible speed and handling.",
+    "bidsCount": 17,
+    "img": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjd8fGNhcnxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+    "id": 9,
+    "name": "Bugatti Chiron",
+    "current_bid": 22850,
+    "time_left": "4 Days left",
+    "title": "Bugatti Chiron",
+    "description": "The Bugatti Chiron is an engineering marvel, combining luxury with performance to create one of the fastest cars ever.",
+    "bidsCount": 3,
+    "img": "https://images.unsplash.com/photo-1494905998402-395d579af36f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzB8fGNhcnxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+    "id": 10,
+    "name": "Tesla Model S Plaid",
+    "current_bid": 12250,
+    "time_left": "2 Days left",
+    "title": "Tesla Model S Plaid",
+    "description": "The Tesla Model S Plaid offers incredible acceleration, cutting-edge technology, and unparalleled performance",
+    "bidsCount": 3,
+    "img": "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDB8fGNhcnxlbnwwfHwwfHx8MA%3D%3D"
+  }
+]
